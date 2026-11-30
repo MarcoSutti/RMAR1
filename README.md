@@ -2,6 +2,10 @@
 
 This MATLAB package regenerates the 20 PDFs used in Figures 3–18 of the manuscript and the paired RMAR1/RMGLS runtime tables for LYAP, NPDE, and SACE.
 
+If you use RMAR1 for your research, please kindly cite the following paper:
+
+> Porcelli, M., Riccietti, E., Sutti, M., RMAR1: A Riemannian Multilevel Adaptive Regularization Method with application to fixed-rank problems.
+
 ## Setup
 
 1. Install MATLAB. The reproduction workflows were developed with MATLAB R2025a.
